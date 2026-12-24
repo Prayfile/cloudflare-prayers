@@ -1,0 +1,62 @@
+{
+  "name": "cloudflare/k2",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "artifact": "v1/artifacts/cloudflare/k2/0.1.0/cloudflare-k2-0.1.0.praypkg",
+      "artifact_hash": "sha256:90a4a749a9b10c2f9245368494b9839189b80e877fd49cbab8bd635d8490cf92",
+      "tree_hash": "sha256:19d70b03db19127938dcfafb2b29411103be5df192abceed1650fe708565ade8",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798128542,
+      "signature": "sha256:c931ea54ec07d549c803b9341f8ba55e2e9cf7c9f6fa30a922530ca85a2a36c5",
+      "derived_metadata": {
+        "summary": "Cloudflare k2 skill packaged for pray — Build and troubleshoot Cloudflare K2 or K2 Streams durable logs. Use for stream setup, producing from Workers or HTTP, c",
+        "topics": [
+          "cloudflare",
+          "skill",
+          "https",
+          "issue",
+          "developers"
+        ],
+        "categories": [
+          "general"
+        ],
+        "possible_effects": [
+          "improves package discovery"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              35,
+              16,
+              23,
+              47,
+              39,
+              29,
+              20,
+              35,
+              18,
+              28,
+              44,
+              24,
+              43,
+              28,
+              50,
+              33
+            ]
+          }
+        ],
+        "file_count": 4,
+        "character_count": 5951,
+        "token_count": 512
+      }
+    }
+  ]
+}

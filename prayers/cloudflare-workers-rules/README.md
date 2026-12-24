@@ -1,4 +1,4 @@
-# prayfile/cloudflare-workers-rules
+# cloudflare/cloudflare-workers-rules
 
 Cloudflare Workers standing rules from rules/workers.mdc
 

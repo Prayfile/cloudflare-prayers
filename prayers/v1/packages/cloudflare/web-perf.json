@@ -1,0 +1,65 @@
+{
+  "name": "cloudflare/web-perf",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "artifact": "v1/artifacts/cloudflare/web-perf/0.1.0/cloudflare-web-perf-0.1.0.praypkg",
+      "artifact_hash": "sha256:7e6b64abde13b6b6e1d6fc12c7910c57e4c9b5e2ad28e309df28d9e862cbbdbd",
+      "tree_hash": "sha256:03938c2d0a52129b7671fc62ee4cbd5d7de979f792accf400bd9dd7889bd8bce",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798128542,
+      "signature": "sha256:1623d3ef2dd072443c59c7a587529e1c9e09d717a58eef1657c7eab13c08d99e",
+      "derived_metadata": {
+        "summary": "Cloudflare web-perf skill packaged for pray — Audit, diagnose, or optimize website loading and interaction performance, Core Web Vitals, and Lighthouse performance sc",
+        "topics": [
+          "performance",
+          "trace",
+          "network",
+          "insight",
+          "chrome"
+        ],
+        "categories": [
+          "general"
+        ],
+        "possible_effects": [
+          "improves package discovery"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              36,
+              35,
+              43,
+              32,
+              51,
+              27,
+              46,
+              15,
+              20,
+              23,
+              50,
+              14,
+              29,
+              29,
+              34,
+              28
+            ]
+          }
+        ],
+        "file_count": 4,
+        "character_count": 11773,
+        "token_count": 512
+      }
+    }
+  ]
+}

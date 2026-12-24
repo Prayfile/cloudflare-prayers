@@ -1,0 +1,32 @@
+Package::Specification.new do |spec|
+  spec.name = "cloudflare/sandbox-next"
+  spec.version = "0.1.0"
+  spec.summary = "Cloudflare sandbox-next skill packaged for pray"
+  spec.description = "Build or maintain Cloudflare Sandbox apps on @cloudflare/sandbox@next (SDK 1.0 preview). Use sandbox-migrate-to-next when porting a stable app."
+  spec.authors = ["Cloudflare, Inc.", "Prayfile"]
+  spec.maintainers = ["Prayfile"]
+  spec.license = "Apache-2.0"
+  spec.homepage = "https://github.com/Prayfile/cloudflare-prayers"
+  spec.source_code_uri = "https://github.com/cloudflare/skills/tree/main/skills/sandbox-next"
+  spec.prayfile_version = ">= 1.27"
+  spec.files = [
+    "README.md",
+    "exports/guidance.md",
+    "skills/sandbox-next/SKILL.md",
+    "skills/sandbox-next/references/api-quick-ref.md",
+    "skills/sandbox-next/references/examples.md",
+    "skills/sandbox-next/references/skill-feedback.md"
+  ]
+  spec.exports = {
+    "guidance" => {
+      type: "fragment",
+      path: "exports/guidance.md",
+      summary: "Standing trigger and constraints for sandbox-next"
+    },
+    "skill" => {
+      type: "folder",
+      path: "skills/sandbox-next",
+      summary: "Build or maintain Cloudflare Sandbox apps on @cloudflare/sandbox@next (SDK 1.0 preview). Use sandbox-migrate-to-next when porting a stable app."
+    }
+  }
+end

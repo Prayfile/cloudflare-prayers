@@ -1,0 +1,62 @@
+{
+  "name": "cloudflare/gateway-workers",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "artifact": "v1/artifacts/cloudflare/gateway-workers/0.1.0/cloudflare-gateway-workers-0.1.0.praypkg",
+      "artifact_hash": "sha256:9db0294cdb767467461714293f46662a5bff4c949dbb31d7eaaeb7a902f09a5a",
+      "tree_hash": "sha256:1c3682df5ed89e77148fc48bd743c46dc65e70fe360ef58e154b11cff7c5ab0f",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798128542,
+      "signature": "sha256:d9af69919b30d3bb84cba943ebc92b9b5700504c80e4129a6f8e70759bd230e0",
+      "derived_metadata": {
+        "summary": "Cloudflare gateway-workers skill packaged for pray — Build, debug, or review Cloudflare Workers invoked by the Forward action in Gateway HTTP policies, including the Gateway",
+        "topics": [
+          "gateway",
+          "cloudflare",
+          "workers",
+          "forward",
+          "traffic"
+        ],
+        "categories": [
+          "general"
+        ],
+        "possible_effects": [
+          "improves package discovery"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              27,
+              21,
+              21,
+              58,
+              29,
+              18,
+              22,
+              47,
+              22,
+              34,
+              23,
+              23,
+              25,
+              57,
+              55,
+              30
+            ]
+          }
+        ],
+        "file_count": 4,
+        "character_count": 8132,
+        "token_count": 512
+      }
+    }
+  ]
+}

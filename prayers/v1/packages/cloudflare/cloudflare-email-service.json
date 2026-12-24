@@ -1,0 +1,65 @@
+{
+  "name": "cloudflare/cloudflare-email-service",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "artifact": "v1/artifacts/cloudflare/cloudflare-email-service/0.1.0/cloudflare-cloudflare-email-service-0.1.0.praypkg",
+      "artifact_hash": "sha256:af96aa7bbc6fc1611a316404e5b39e8b5a1169c038810383f4cc6cccd4a6b2d6",
+      "tree_hash": "sha256:dc511ab113a4916cb5f31109dad2b1ac0a05180d439aa486a7ca918c8a947e86",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798128542,
+      "signature": "sha256:28469d2624ca9776571506d73e5d4f03a9018e904ba094f98dceab28b696ea1f",
+      "derived_metadata": {
+        "summary": "Cloudflare cloudflare-email-service skill packaged for pray — Implement or troubleshoot Cloudflare Email Sending and Email Routing integrations and their delivery configuration.",
+        "topics": [
+          "email",
+          "cloudflare",
+          "sending",
+          "service",
+          "references"
+        ],
+        "categories": [
+          "automation"
+        ],
+        "possible_effects": [
+          "reduces manual steps"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              23,
+              22,
+              71,
+              40,
+              22,
+              16,
+              56,
+              49,
+              12,
+              24,
+              16,
+              21,
+              38,
+              39,
+              52,
+              11
+            ]
+          }
+        ],
+        "file_count": 9,
+        "character_count": 35180,
+        "token_count": 512
+      }
+    }
+  ]
+}

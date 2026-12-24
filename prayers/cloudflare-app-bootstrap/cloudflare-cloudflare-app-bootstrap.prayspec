@@ -1,0 +1,30 @@
+Package::Specification.new do |spec|
+  spec.name = "cloudflare/cloudflare-app-bootstrap"
+  spec.version = "0.1.0"
+  spec.summary = "Cloudflare cloudflare-app-bootstrap skill packaged for pray"
+  spec.description = "Get a Cloudflare Workers app to a working local request by connecting its bindings, secrets, and initial data, then verifying real application behavior. Use for app setup or onboarding after the project exists; use frameworks-on-cloudflare or cf-cli to create or configure the project, and wrangler or cf-cli for isolated commands."
+  spec.authors = ["Cloudflare, Inc.", "Prayfile"]
+  spec.maintainers = ["Prayfile"]
+  spec.license = "Apache-2.0"
+  spec.homepage = "https://github.com/Prayfile/cloudflare-prayers"
+  spec.source_code_uri = "https://github.com/cloudflare/skills/tree/main/skills/cloudflare-app-bootstrap"
+  spec.prayfile_version = ">= 1.27"
+  spec.files = [
+    "README.md",
+    "exports/guidance.md",
+    "skills/cloudflare-app-bootstrap/SKILL.md",
+    "skills/cloudflare-app-bootstrap/references/skill-feedback.md"
+  ]
+  spec.exports = {
+    "guidance" => {
+      type: "fragment",
+      path: "exports/guidance.md",
+      summary: "Standing trigger and constraints for cloudflare-app-bootstrap"
+    },
+    "skill" => {
+      type: "folder",
+      path: "skills/cloudflare-app-bootstrap",
+      summary: "Get a Cloudflare Workers app to a working local request by connecting its bindings, secrets, and initial data, then verifying real application behavior. Use for app setup or onboarding after the project exists; use frameworks-on-cloudflare or cf-cli to create or configure the project, and wrangler or cf-cli for isolated commands."
+    }
+  }
+end

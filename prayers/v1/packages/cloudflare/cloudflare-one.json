@@ -1,0 +1,65 @@
+{
+  "name": "cloudflare/cloudflare-one",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "artifact": "v1/artifacts/cloudflare/cloudflare-one/0.1.0/cloudflare-cloudflare-one-0.1.0.praypkg",
+      "artifact_hash": "sha256:95120b61b9d792adc4c890abc29b64053b648877c70b4f58a52e34e477b25ec4",
+      "tree_hash": "sha256:72a94ddd323930c985f50c5a5f720ad8d0a9c1f7e056919c17c79fe7e3d62dfb",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798128542,
+      "signature": "sha256:62c9c93c09a18f7fc66700ea141ec00b5bcf32990e63e4d0ecca5acec20a6e7d",
+      "derived_metadata": {
+        "summary": "Cloudflare cloudflare-one skill packaged for pray — Design, configure, troubleshoot, or review Cloudflare One Zero Trust and SASE deployments. Use cloudflare-one-migrations",
+        "topics": [
+          "cloudflare",
+          "access",
+          "service",
+          "client",
+          "token"
+        ],
+        "categories": [
+          "security"
+        ],
+        "possible_effects": [
+          "surfaces trust-sensitive behavior"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              42,
+              21,
+              24,
+              43,
+              36,
+              31,
+              25,
+              38,
+              23,
+              36,
+              34,
+              33,
+              31,
+              54,
+              24,
+              17
+            ]
+          }
+        ],
+        "file_count": 4,
+        "character_count": 30048,
+        "token_count": 512
+      }
+    }
+  ]
+}

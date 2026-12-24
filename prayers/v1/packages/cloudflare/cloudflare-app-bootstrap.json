@@ -1,0 +1,65 @@
+{
+  "name": "cloudflare/cloudflare-app-bootstrap",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "artifact": "v1/artifacts/cloudflare/cloudflare-app-bootstrap/0.1.0/cloudflare-cloudflare-app-bootstrap-0.1.0.praypkg",
+      "artifact_hash": "sha256:445485ffc6dd4518aa82646017317e1578b34e27c1b3562f04aa0dd69936025f",
+      "tree_hash": "sha256:7a29be862591e94c3f3f3ba4b42fa14a5b57af66ad6527083e74cfb81c6d8d1a",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798128542,
+      "signature": "sha256:ea9fb3c89153727268cb2d222d28822e7bd4d1e9dafe7dd6258150945e92a36d",
+      "derived_metadata": {
+        "summary": "Cloudflare cloudflare-app-bootstrap skill packaged for pray — Get a Cloudflare Workers app to a working local request by connecting its bindings, secrets, and initial data, then veri",
+        "topics": [
+          "cloudflare",
+          "configuration",
+          "local",
+          "workers",
+          "project"
+        ],
+        "categories": [
+          "general"
+        ],
+        "possible_effects": [
+          "improves package discovery"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              37,
+              23,
+              13,
+              56,
+              37,
+              35,
+              34,
+              54,
+              9,
+              17,
+              31,
+              24,
+              21,
+              45,
+              35,
+              41
+            ]
+          }
+        ],
+        "file_count": 4,
+        "character_count": 9820,
+        "token_count": 512
+      }
+    }
+  ]
+}

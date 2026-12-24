@@ -1,0 +1,30 @@
+Package::Specification.new do |spec|
+  spec.name = "cloudflare/gateway-workers"
+  spec.version = "0.1.0"
+  spec.summary = "Cloudflare gateway-workers skill packaged for pray"
+  spec.description = "Build, debug, or review Cloudflare Workers invoked by the Forward action in Gateway HTTP policies, including the GatewayMiddleware entrypoint, Gateway types, context, and continuation."
+  spec.authors = ["Cloudflare, Inc.", "Prayfile"]
+  spec.maintainers = ["Prayfile"]
+  spec.license = "Apache-2.0"
+  spec.homepage = "https://github.com/Prayfile/cloudflare-prayers"
+  spec.source_code_uri = "https://github.com/cloudflare/skills/tree/main/skills/gateway-workers"
+  spec.prayfile_version = ">= 1.27"
+  spec.files = [
+    "README.md",
+    "exports/guidance.md",
+    "skills/gateway-workers/SKILL.md",
+    "skills/gateway-workers/references/skill-feedback.md"
+  ]
+  spec.exports = {
+    "guidance" => {
+      type: "fragment",
+      path: "exports/guidance.md",
+      summary: "Standing trigger and constraints for gateway-workers"
+    },
+    "skill" => {
+      type: "folder",
+      path: "skills/gateway-workers",
+      summary: "Build, debug, or review Cloudflare Workers invoked by the Forward action in Gateway HTTP policies, including the GatewayMiddleware entrypoint, Gateway types, context, and continuation."
+    }
+  }
+end

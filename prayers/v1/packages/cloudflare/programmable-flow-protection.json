@@ -1,0 +1,65 @@
+{
+  "name": "cloudflare/programmable-flow-protection",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "artifact": "v1/artifacts/cloudflare/programmable-flow-protection/0.1.0/cloudflare-programmable-flow-protection-0.1.0.praypkg",
+      "artifact_hash": "sha256:f6ed5a1833c1cb7c4943052efdc966a6fb29495c48f6ae075bd7183c8bf0669f",
+      "tree_hash": "sha256:eb3eb1ea60936f96390e4790575b962be805a2b1b1a670808a69f9932f35cc51",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798128542,
+      "signature": "sha256:47b45c8df7eedd0030b1b43b2af4b36fb33a18c07af341430083d66b258a007b",
+      "derived_metadata": {
+        "summary": "Cloudflare programmable-flow-protection skill packaged for pray — Write, verify, test, debug, review, or deploy Cloudflare Programmable Flow Protection (PFP) programs, C compiled to eBPF",
+        "topics": [
+          "protection",
+          "ddos",
+          "flow",
+          "programmable",
+          "cloudflare"
+        ],
+        "categories": [
+          "testing"
+        ],
+        "possible_effects": [
+          "improves validation"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              16,
+              14,
+              30,
+              100,
+              17,
+              20,
+              39,
+              21,
+              9,
+              21,
+              13,
+              55,
+              22,
+              23,
+              88,
+              24
+            ]
+          }
+        ],
+        "file_count": 4,
+        "character_count": 11811,
+        "token_count": 512
+      }
+    }
+  ]
+}

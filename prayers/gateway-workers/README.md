@@ -1,4 +1,4 @@
-# prayfile/gateway-workers
+# cloudflare/gateway-workers
 
 Cloudflare gateway-workers skill: Build, debug, or review Cloudflare Workers invoked by the Forward action in Gateway HTTP policies, including the Gateway
 

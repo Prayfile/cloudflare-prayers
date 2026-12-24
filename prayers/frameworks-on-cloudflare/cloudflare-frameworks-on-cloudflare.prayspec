@@ -1,0 +1,30 @@
+Package::Specification.new do |spec|
+  spec.name = "cloudflare/frameworks-on-cloudflare"
+  spec.version = "0.1.0"
+  spec.summary = "Cloudflare frameworks-on-cloudflare skill packaged for pray"
+  spec.description = "Build, migrate, and deploy web-framework applications on Cloudflare Workers. Use when a framework project such as Astro, SvelteKit, React Router, TanStack Start, Nuxt, Hono, or a React or Vue SPA targets Cloudflare, or when a framework repository contains Workers deployment configuration."
+  spec.authors = ["Cloudflare, Inc.", "Prayfile"]
+  spec.maintainers = ["Prayfile"]
+  spec.license = "Apache-2.0"
+  spec.homepage = "https://github.com/Prayfile/cloudflare-prayers"
+  spec.source_code_uri = "https://github.com/cloudflare/skills/tree/main/skills/frameworks-on-cloudflare"
+  spec.prayfile_version = ">= 1.27"
+  spec.files = [
+    "README.md",
+    "exports/guidance.md",
+    "skills/frameworks-on-cloudflare/SKILL.md",
+    "skills/frameworks-on-cloudflare/references/skill-feedback.md"
+  ]
+  spec.exports = {
+    "guidance" => {
+      type: "fragment",
+      path: "exports/guidance.md",
+      summary: "Standing trigger and constraints for frameworks-on-cloudflare"
+    },
+    "skill" => {
+      type: "folder",
+      path: "skills/frameworks-on-cloudflare",
+      summary: "Build, migrate, and deploy web-framework applications on Cloudflare Workers. Use when a framework project such as Astro, SvelteKit, React Router, TanStack Start, Nuxt, Hono, or a React or Vue SPA targets Cloudflare, or when a framework repository contains Workers deployment configuration."
+    }
+  }
+end

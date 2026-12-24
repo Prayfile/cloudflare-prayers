@@ -1,0 +1,65 @@
+{
+  "name": "cloudflare/sandbox-next",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "artifact": "v1/artifacts/cloudflare/sandbox-next/0.1.0/cloudflare-sandbox-next-0.1.0.praypkg",
+      "artifact_hash": "sha256:e344962025c71906e242d333f10e7827ed0aa02b3ca9cf6e482a1bfbc69c4919",
+      "tree_hash": "sha256:f64d002ef9284747ca0208d588ff8245213dade4d27ef3081affca045ae84026",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798128542,
+      "signature": "sha256:dc94f047d027f5db3bdbc5ca0dd2b517a75cb6c142c629932210862d544bf5b6",
+      "derived_metadata": {
+        "summary": "Cloudflare sandbox-next skill packaged for pray — Build or maintain Cloudflare Sandbox apps on @cloudflare/sandbox@next (SDK 1.0 preview). Use sandbox-migrate-to-next whe",
+        "topics": [
+          "sandbox",
+          "cloudflare",
+          "next",
+          "https",
+          "developers"
+        ],
+        "categories": [
+          "documentation"
+        ],
+        "possible_effects": [
+          "clarifies usage"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              13,
+              25,
+              16,
+              56,
+              32,
+              29,
+              49,
+              86,
+              14,
+              32,
+              22,
+              34,
+              21,
+              11,
+              59,
+              13
+            ]
+          }
+        ],
+        "file_count": 6,
+        "character_count": 13103,
+        "token_count": 512
+      }
+    }
+  ]
+}

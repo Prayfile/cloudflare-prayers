@@ -1,0 +1,69 @@
+{
+  "name": "cloudflare/cloudflare",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "artifact": "v1/artifacts/cloudflare/cloudflare/0.1.0/cloudflare-cloudflare-0.1.0.praypkg",
+      "artifact_hash": "sha256:819d576ef06b20ea55f745f9dbfbb798d5c73cbd4581923f60562d13cb73eeb8",
+      "tree_hash": "sha256:719cbb7ce2a5de85675f3ce4ea89f24396d3376c45010ea3be47294ddbb962d5",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798128542,
+      "signature": "sha256:8dae2b9a774056f2ebd2c74dfba65761c9da53b33b8151cd382da8e2333309e7",
+      "derived_metadata": {
+        "summary": "Cloudflare cloudflare skill packaged for pray — Discover and choose Cloudflare products for apps, APIs, AI agents, storage, networking, and security. Use for architectu",
+        "topics": [
+          "cloudflare",
+          "wrangler",
+          "products",
+          "user",
+          "product"
+        ],
+        "categories": [
+          "automation",
+          "security",
+          "testing"
+        ],
+        "possible_effects": [
+          "improves validation",
+          "surfaces trust-sensitive behavior",
+          "reduces manual steps"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              26,
+              22,
+              24,
+              57,
+              43,
+              36,
+              39,
+              28,
+              23,
+              15,
+              31,
+              41,
+              30,
+              37,
+              44,
+              16
+            ]
+          }
+        ],
+        "file_count": 132,
+        "character_count": 300085,
+        "token_count": 512
+      }
+    }
+  ]
+}

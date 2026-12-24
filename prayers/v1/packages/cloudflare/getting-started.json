@@ -1,0 +1,61 @@
+{
+  "name": "cloudflare/getting-started",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "artifact": "v1/artifacts/cloudflare/getting-started/0.1.0/cloudflare-getting-started-0.1.0.praypkg",
+      "artifact_hash": "sha256:f31ad511c7294946d1370c20c2918a033cf19ee0cdf230a974b54e121e5dc060",
+      "tree_hash": "sha256:7efff549cf39b0211818b60effe4c098e0682405e7032d4acfc1093f3ad7d924",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798128542,
+      "signature": "sha256:4b37738d0cf4ae65b40bcf9ae474cfbc0bd9208fcbc5185f94582bf7a9be976c",
+      "derived_metadata": {
+        "summary": "Install pray and consume this catalog from a Prayfile — Consumer install notes for this pray catalog.",
+        "topics": [
+          "pray",
+          "catalog",
+          "install",
+          "agents",
+          "prayfile"
+        ],
+        "categories": [
+          "automation"
+        ],
+        "possible_effects": [
+          "reduces manual steps"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              3,
+              3,
+              2,
+              4,
+              8,
+              5,
+              2,
+              2,
+              1,
+              1,
+              1,
+              2,
+              10,
+              2,
+              4,
+              0
+            ]
+          }
+        ],
+        "file_count": 2,
+        "character_count": 485,
+        "token_count": 50
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "name": "cloudflare/artifacts",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "artifact": "v1/artifacts/cloudflare/artifacts/0.1.0/cloudflare-artifacts-0.1.0.praypkg",
+      "artifact_hash": "sha256:cc49302b2709b74785409a49cead6c64ec31b05a6adeff844dcdc44ca42a77b8",
+      "tree_hash": "sha256:6d9a035d2334195f18ece68ecd38bb4c33cb448641bf24529cb57188c9c8cb8a",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798128542,
+      "signature": "sha256:e3ddd3737241a96dad5839a9ef3d538f0aa41618a90b2cd575058bc64d2cb215",
+      "derived_metadata": {
+        "summary": "Cloudflare artifacts skill packaged for pray — Build, debug, or review code that uses Cloudflare Artifacts, Git-compatible versioned storage, from Workers, the REST AP",
+        "topics": [
+          "artifacts",
+          "cloudflare",
+          "developers",
+          "https",
+          "index"
+        ],
+        "categories": [
+          "general"
+        ],
+        "possible_effects": [
+          "improves package discovery"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              42,
+              19,
+              25,
+              41,
+              16,
+              32,
+              26,
+              38,
+              21,
+              25,
+              18,
+              33,
+              21,
+              24,
+              69,
+              62
+            ]
+          }
+        ],
+        "file_count": 4,
+        "character_count": 11155,
+        "token_count": 512
+      }
+    }
+  ]
+}

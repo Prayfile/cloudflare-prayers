@@ -1,0 +1,65 @@
+{
+  "name": "cloudflare/durable-objects",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "artifact": "v1/artifacts/cloudflare/durable-objects/0.1.0/cloudflare-durable-objects-0.1.0.praypkg",
+      "artifact_hash": "sha256:66e917e218b7dbc79921adde039fa53a4f82a2bfee6b6a4b787d055ab96b9884",
+      "tree_hash": "sha256:96a512a6c2ce9b9db9f81962d898a3a890334e2579b4a03262439715be1a66c4",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798128542,
+      "signature": "sha256:6b66f12eccf4bde78c8f302dee754d65e40d49d0ac09a74e28ec56fd406ef09e",
+      "derived_metadata": {
+        "summary": "Cloudflare durable-objects skill packaged for pray — Build, debug, or review Cloudflare Durable Objects code for persistent state and coordination.",
+        "topics": [
+          "durable",
+          "objects",
+          "cloudflare",
+          "workers",
+          "const"
+        ],
+        "categories": [
+          "testing"
+        ],
+        "possible_effects": [
+          "improves validation"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              22,
+              11,
+              30,
+              28,
+              69,
+              30,
+              32,
+              43,
+              16,
+              39,
+              21,
+              45,
+              24,
+              34,
+              33,
+              35
+            ]
+          }
+        ],
+        "file_count": 7,
+        "character_count": 22946,
+        "token_count": 512
+      }
+    }
+  ]
+}

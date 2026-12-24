@@ -1,4 +1,4 @@
-# prayfile/getting-started
+# cloudflare/getting-started
 
 Install pray and consume this catalog from a Prayfile
 

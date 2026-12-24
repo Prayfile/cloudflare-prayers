@@ -1,0 +1,65 @@
+{
+  "name": "cloudflare/frameworks-on-cloudflare",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "artifact": "v1/artifacts/cloudflare/frameworks-on-cloudflare/0.1.0/cloudflare-frameworks-on-cloudflare-0.1.0.praypkg",
+      "artifact_hash": "sha256:670af0bde63c18c6130692acdf33c584a5f6be9946e10bd5adb501ab9326203b",
+      "tree_hash": "sha256:50bd6d480d7324842c651ba43f838e205579eed71c944c07d855bf2b8f812509",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798128542,
+      "signature": "sha256:317eb27c233b75d954c912cb67607fa3368ef1726c6124d8ce100aa6dd00074b",
+      "derived_metadata": {
+        "summary": "Cloudflare frameworks-on-cloudflare skill packaged for pray — Build, migrate, and deploy web-framework applications on Cloudflare Workers. Use when a framework project such as Astro,",
+        "topics": [
+          "cloudflare",
+          "framework",
+          "project",
+          "workers",
+          "skill"
+        ],
+        "categories": [
+          "general"
+        ],
+        "possible_effects": [
+          "improves package discovery"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              16,
+              11,
+              27,
+              58,
+              59,
+              25,
+              54,
+              44,
+              15,
+              11,
+              12,
+              38,
+              35,
+              36,
+              43,
+              28
+            ]
+          }
+        ],
+        "file_count": 4,
+        "character_count": 10207,
+        "token_count": 512
+      }
+    }
+  ]
+}

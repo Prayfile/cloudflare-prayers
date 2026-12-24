@@ -1,0 +1,65 @@
+{
+  "name": "cloudflare/sandbox-stable",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "artifact": "v1/artifacts/cloudflare/sandbox-stable/0.1.0/cloudflare-sandbox-stable-0.1.0.praypkg",
+      "artifact_hash": "sha256:037a7dcd2b71bfb3af0f154197d72a5ab14a9e063d045f60b6b85e335ed3bcbd",
+      "tree_hash": "sha256:f76e2588560fec02805508b1422df36fcf09701261a54754cdbb69d632136a71",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798128542,
+      "signature": "sha256:440fb4ed76ebcc1a2b3574feaaa82ddae03efd66e4791fcf98a4b057167e78d4",
+      "derived_metadata": {
+        "summary": "Cloudflare sandbox-stable skill packaged for pray — Build or maintain Cloudflare Sandbox apps on the stable @cloudflare/sandbox package. Use sandbox-next for preview apps a",
+        "topics": [
+          "sandbox",
+          "cloudflare",
+          "stable",
+          "next",
+          "https"
+        ],
+        "categories": [
+          "general"
+        ],
+        "possible_effects": [
+          "improves package discovery"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              24,
+              19,
+              20,
+              80,
+              25,
+              33,
+              41,
+              79,
+              17,
+              23,
+              16,
+              28,
+              22,
+              21,
+              51,
+              13
+            ]
+          }
+        ],
+        "file_count": 4,
+        "character_count": 12894,
+        "token_count": 512
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+Package::Specification.new do |spec|
+  spec.name = "cloudflare/basin"
+  spec.version = "0.1.0"
+  spec.summary = "Cloudflare basin skill packaged for pray"
+  spec.description = "Build and troubleshoot Cloudflare Basin analytics workflows with Basin Pipelines, Basin Catalog, and Basin SQL. Use for streaming data into R2 Iceberg tables, managing catalogs, or querying those tables; also use for requests using the former Data Platform, Pipelines, R2 Data Catalog, or R2 SQL names."
+  spec.authors = ["Cloudflare, Inc.", "Prayfile"]
+  spec.maintainers = ["Prayfile"]
+  spec.license = "Apache-2.0"
+  spec.homepage = "https://github.com/Prayfile/cloudflare-prayers"
+  spec.source_code_uri = "https://github.com/cloudflare/skills/tree/main/skills/basin"
+  spec.prayfile_version = ">= 1.27"
+  spec.files = [
+    "README.md",
+    "exports/guidance.md",
+    "skills/basin/SKILL.md",
+    "skills/basin/references/catalog/README.md",
+    "skills/basin/references/catalog/api.md",
+    "skills/basin/references/catalog/configuration.md",
+    "skills/basin/references/catalog/gotchas.md",
+    "skills/basin/references/catalog/patterns.md",
+    "skills/basin/references/pipelines/README.md",
+    "skills/basin/references/pipelines/api.md",
+    "skills/basin/references/pipelines/configuration.md",
+    "skills/basin/references/pipelines/gotchas.md",
+    "skills/basin/references/pipelines/patterns.md",
+    "skills/basin/references/skill-feedback.md",
+    "skills/basin/references/sql/README.md",
+    "skills/basin/references/sql/api.md",
+    "skills/basin/references/sql/configuration.md",
+    "skills/basin/references/sql/gotchas.md",
+    "skills/basin/references/sql/patterns.md"
+  ]
+  spec.exports = {
+    "guidance" => {
+      type: "fragment",
+      path: "exports/guidance.md",
+      summary: "Standing trigger and constraints for basin"
+    },
+    "skill" => {
+      type: "folder",
+      path: "skills/basin",
+      summary: "Build and troubleshoot Cloudflare Basin analytics workflows with Basin Pipelines, Basin Catalog, and Basin SQL. Use for streaming data into R2 Iceberg tables, managing catalogs, or querying those tables; also use for requests using the former Data Platform, Pipelines, R2 Data Catalog, or R2 SQL names."
+    }
+  }
+end

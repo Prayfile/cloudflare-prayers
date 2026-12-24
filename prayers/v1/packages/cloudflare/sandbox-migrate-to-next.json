@@ -1,0 +1,65 @@
+{
+  "name": "cloudflare/sandbox-migrate-to-next",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "artifact": "v1/artifacts/cloudflare/sandbox-migrate-to-next/0.1.0/cloudflare-sandbox-migrate-to-next-0.1.0.praypkg",
+      "artifact_hash": "sha256:f76b5c8958ff207d02173a52e2fa3c16723c34f8204d16b11bf3e01cc77039b6",
+      "tree_hash": "sha256:aee5f248d8d7fbd223e6b8d1c86a5c453ef6efa04a62df2142b30b523b60a2a1",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798128542,
+      "signature": "sha256:21281526225358b20043a17442630efb69e2e2b568a5023025448c1782cf6962",
+      "derived_metadata": {
+        "summary": "Cloudflare sandbox-migrate-to-next skill packaged for pray — Migrate Cloudflare Sandbox apps from stable @cloudflare/sandbox to @cloudflare/sandbox@next (SDK 1.0 preview). Use sandb",
+        "topics": [
+          "sandbox",
+          "cloudflare",
+          "next",
+          "migrate",
+          "stable"
+        ],
+        "categories": [
+          "general"
+        ],
+        "possible_effects": [
+          "improves package discovery"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              14,
+              27,
+              15,
+              64,
+              22,
+              31,
+              51,
+              77,
+              16,
+              27,
+              24,
+              50,
+              18,
+              12,
+              46,
+              18
+            ]
+          }
+        ],
+        "file_count": 4,
+        "character_count": 11541,
+        "token_count": 512
+      }
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "name": "cloudflare/workers-profiling",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "artifact": "v1/artifacts/cloudflare/workers-profiling/0.1.0/cloudflare-workers-profiling-0.1.0.praypkg",
+      "artifact_hash": "sha256:2aa4a4e77827a4c764cd26f96521e34539c194d29ae36cd8821be26af1a2ce66",
+      "tree_hash": "sha256:a4ab459b0e0f9d34a4b40c46a3a32c0620a92ffce260d11fb4742778ed806a7a",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798128542,
+      "signature": "sha256:3c89c83001e8525c991a4331337ec39507b3a499dd28e94e0c6c34e72aca1e5f",
+      "derived_metadata": {
+        "summary": "Cloudflare workers-profiling skill packaged for pray — Profile or debug CPU usage and memory allocation in deployed Cloudflare Workers and Durable Objects. Then use this infor",
+        "topics": [
+          "profiling",
+          "skill",
+          "workers",
+          "cloudflare",
+          "user"
+        ],
+        "categories": [
+          "general"
+        ],
+        "possible_effects": [
+          "improves package discovery"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              31,
+              26,
+              27,
+              45,
+              51,
+              27,
+              48,
+              28,
+              15,
+              32,
+              37,
+              21,
+              27,
+              35,
+              35,
+              27
+            ]
+          }
+        ],
+        "file_count": 4,
+        "character_count": 5616,
+        "token_count": 512
+      }
+    }
+  ]
+}

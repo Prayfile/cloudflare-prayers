@@ -1,0 +1,65 @@
+{
+  "name": "cloudflare/flagship",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "artifact": "v1/artifacts/cloudflare/flagship/0.1.0/cloudflare-flagship-0.1.0.praypkg",
+      "artifact_hash": "sha256:c01443c278f4d206f64ec091508782c1f63d3d8de8818e70bae66f3209790361",
+      "tree_hash": "sha256:50b4d8960fc0411551fc30ed0b5bbbfcf208cd70f767afd8bea5a7bb034cd677",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798128542,
+      "signature": "sha256:e42024ff4f1ccbbfbcb563cd3b7138fe91edc28d3c29edee19d83a74756ed122",
+      "derived_metadata": {
+        "summary": "Cloudflare flagship skill packaged for pray — Build, debug, or review code that uses Cloudflare Flagship feature flags from Workers, OpenFeature SDKs, the evaluation",
+        "topics": [
+          "flagship",
+          "cloudflare",
+          "developers",
+          "https",
+          "index"
+        ],
+        "categories": [
+          "general"
+        ],
+        "possible_effects": [
+          "improves package discovery"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              40,
+              13,
+              17,
+              54,
+              20,
+              27,
+              22,
+              16,
+              7,
+              36,
+              27,
+              33,
+              65,
+              26,
+              67,
+              42
+            ]
+          }
+        ],
+        "file_count": 4,
+        "character_count": 11931,
+        "token_count": 512
+      }
+    }
+  ]
+}

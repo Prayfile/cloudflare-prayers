@@ -1,0 +1,65 @@
+{
+  "name": "cloudflare/workers-best-practices",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "artifact": "v1/artifacts/cloudflare/workers-best-practices/0.1.0/cloudflare-workers-best-practices-0.1.0.praypkg",
+      "artifact_hash": "sha256:dea209300c58c0cce442a66e26f3a98c051556d2da5d19ec6d4812f3be1b52c5",
+      "tree_hash": "sha256:4677109758b714a2e05ea49d201f268118d7b306149bc731d242b0d71a1bf0fb",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798128542,
+      "signature": "sha256:e37bcb5bf8350f32c07e035576d3f7b519be1bf2b2f5046759d537dec6e7679c",
+      "derived_metadata": {
+        "summary": "Cloudflare workers-best-practices skill packaged for pray — Cloudflare Workers best practices for production applications. Use when writing, reviewing, or configuring Workers.",
+        "topics": [
+          "workers",
+          "cloudflare",
+          "best",
+          "practices",
+          "configuration"
+        ],
+        "categories": [
+          "general"
+        ],
+        "possible_effects": [
+          "improves package discovery"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              41,
+              20,
+              20,
+              34,
+              23,
+              41,
+              29,
+              38,
+              23,
+              41,
+              26,
+              22,
+              23,
+              54,
+              32,
+              45
+            ]
+          }
+        ],
+        "file_count": 7,
+        "character_count": 34344,
+        "token_count": 512
+      }
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+Package::Specification.new do |spec|
+  spec.name = "cloudflare/agents-sdk"
+  spec.version = "0.1.0"
+  spec.summary = "Cloudflare agents-sdk skill packaged for pray"
+  spec.description = "Build, debug, or review Cloudflare Agents SDK applications using the agents package."
+  spec.authors = ["Cloudflare, Inc.", "Prayfile"]
+  spec.maintainers = ["Prayfile"]
+  spec.license = "Apache-2.0"
+  spec.homepage = "https://github.com/Prayfile/cloudflare-prayers"
+  spec.source_code_uri = "https://github.com/cloudflare/skills/tree/main/skills/agents-sdk"
+  spec.prayfile_version = ">= 1.27"
+  spec.files = [
+    "README.md",
+    "exports/guidance.md",
+    "skills/agents-sdk/SKILL.md",
+    "skills/agents-sdk/references/browse-the-web.md",
+    "skills/agents-sdk/references/callable.md",
+    "skills/agents-sdk/references/client-sdk.md",
+    "skills/agents-sdk/references/codemode.md",
+    "skills/agents-sdk/references/configuration.md",
+    "skills/agents-sdk/references/durable-execution.md",
+    "skills/agents-sdk/references/email.md",
+    "skills/agents-sdk/references/human-in-the-loop.md",
+    "skills/agents-sdk/references/mcp.md",
+    "skills/agents-sdk/references/observability.md",
+    "skills/agents-sdk/references/queue-retries.md",
+    "skills/agents-sdk/references/routing.md",
+    "skills/agents-sdk/references/server-driven-messages.md",
+    "skills/agents-sdk/references/skill-feedback.md",
+    "skills/agents-sdk/references/state-scheduling.md",
+    "skills/agents-sdk/references/streaming-chat.md",
+    "skills/agents-sdk/references/think.md",
+    "skills/agents-sdk/references/voice.md",
+    "skills/agents-sdk/references/webhooks-push.md",
+    "skills/agents-sdk/references/workflows.md"
+  ]
+  spec.exports = {
+    "guidance" => {
+      type: "fragment",
+      path: "exports/guidance.md",
+      summary: "Standing trigger and constraints for agents-sdk"
+    },
+    "skill" => {
+      type: "folder",
+      path: "skills/agents-sdk",
+      summary: "Build, debug, or review Cloudflare Agents SDK applications using the agents package."
+    }
+  }
+end

@@ -1,0 +1,62 @@
+{
+  "name": "cloudflare/nextjs-on-cloudflare",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "artifact": "v1/artifacts/cloudflare/nextjs-on-cloudflare/0.1.0/cloudflare-nextjs-on-cloudflare-0.1.0.praypkg",
+      "artifact_hash": "sha256:ac4e37cb9b0565ae5be3e43291335c6e4a98f4b4eedf78aab36576d028b3b8c1",
+      "tree_hash": "sha256:3f6012337495dd003ec7cd39539b66804dd418090dfa8d6703494cb2ff73c381",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798128542,
+      "signature": "sha256:99327dae204aa344558832075860483c4eb03ff9e14cc2e6f85c9fcc5eee2c5f",
+      "derived_metadata": {
+        "summary": "Cloudflare nextjs-on-cloudflare skill packaged for pray — Build, migrate, and deploy Next.js apps on Cloudflare Workers with vinext. Use when starting a Next.js project on Cloudf",
+        "topics": [
+          "cloudflare",
+          "vinext",
+          "skill",
+          "next",
+          "workers"
+        ],
+        "categories": [
+          "general"
+        ],
+        "possible_effects": [
+          "improves package discovery"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              26,
+              43,
+              25,
+              60,
+              40,
+              38,
+              35,
+              28,
+              9,
+              30,
+              32,
+              18,
+              32,
+              25,
+              39,
+              32
+            ]
+          }
+        ],
+        "file_count": 4,
+        "character_count": 6608,
+        "token_count": 512
+      }
+    }
+  ]
+}
