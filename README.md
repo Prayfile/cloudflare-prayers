@@ -1,111 +1,153 @@
-# Cloudflare Skills
+# Cloudflare prayers
 
-A collection of [Agent Skills](https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills) for building on Cloudflare, Workers, the Agents SDK, and the wider Cloudflare Developer Platform.
+Cloudflare agent skills and Workers rules packaged for pray.
 
-## Installing
+Unofficial GitHub fork of [cloudflare/skills](https://github.com/cloudflare/skills), converted into [pray](https://github.com/kiskolabs/pray) packages. This repository is not affiliated with or endorsed by the upstream authors.
 
-Use the native plugin where supported to install both Cloudflare guidance and the Cloudflare MCP server. Agents that only support the Agent Skills standard can install the skills separately.
+Upstream skills are Apache-2.0. Keep the Cloudflare license and notices.
 
-### Codex
+Standing rules render into `AGENTS.md`. Situational procedures render as skills under `.agents/skills/`.
 
-Install from the Cloudflare plugin marketplace:
+## Install pray
 
 ```sh
-codex plugin marketplace add cloudflare/skills
-codex plugin add cloudflare@cloudflare
+cargo install pray-cli --locked
 ```
 
-Start a new Codex session after installation.
+Use pray 1.33.0 or newer.
 
-### Claude Code
+## Use from a git source
 
-Install using the [plugin marketplace](https://code.claude.com/docs/en/plugins/install#add-a-marketplace):
+```prayfile
+prayfile "1"
 
+source "cloudflare", git: "https://github.com/Prayfile/cloudflare-prayers.git", path: "prayers"
+
+compose "AGENTS.md" do
+  pray ".agents/project.md"
+  pray "prayfile/getting-started", "~> 0.1", export: "guidance"
+  pray "prayfile/overview", "~> 0.1", export: "guidance"
+  pray "prayfile/cloudflare-workers-rules", "~> 0.1", export: "guidance"
+  pray "prayfile/agents-sdk", "~> 0.1", export: "guidance"
+  pray "prayfile/artifacts", "~> 0.1", export: "guidance"
+end
+
+tree ".agents/skills" do
+  pray "prayfile/cloudflare-workers-rules", "~> 0.1", export: "skill"
+  pray "prayfile/agents-sdk", "~> 0.1", export: "skill"
+  pray "prayfile/artifacts", "~> 0.1", export: "skill"
+  pray "prayfile/basin", "~> 0.1", export: "skill"
+  pray "prayfile/cf-cli", "~> 0.1", export: "skill"
+  pray "prayfile/cloudflare", "~> 0.1", export: "skill"
+  pray "prayfile/cloudflare-app-bootstrap", "~> 0.1", export: "skill"
+  pray "prayfile/cloudflare-email-service", "~> 0.1", export: "skill"
+  pray "prayfile/cloudflare-one", "~> 0.1", export: "skill"
+  pray "prayfile/cloudflare-one-migrations", "~> 0.1", export: "skill"
+  pray "prayfile/durable-objects", "~> 0.1", export: "skill"
+  pray "prayfile/flagship", "~> 0.1", export: "skill"
+  pray "prayfile/frameworks-on-cloudflare", "~> 0.1", export: "skill"
+  pray "prayfile/gateway-workers", "~> 0.1", export: "skill"
+  pray "prayfile/k2", "~> 0.1", export: "skill"
+  pray "prayfile/nextjs-on-cloudflare", "~> 0.1", export: "skill"
+  pray "prayfile/programmable-flow-protection", "~> 0.1", export: "skill"
+  pray "prayfile/sandbox-migrate-to-next", "~> 0.1", export: "skill"
+  pray "prayfile/sandbox-next", "~> 0.1", export: "skill"
+  pray "prayfile/sandbox-stable", "~> 0.1", export: "skill"
+  pray "prayfile/turnstile-spin", "~> 0.1", export: "skill"
+  pray "prayfile/web-perf", "~> 0.1", export: "skill"
+  pray "prayfile/workers-best-practices", "~> 0.1", export: "skill"
+  pray "prayfile/workers-development", "~> 0.1", export: "skill"
+  pray "prayfile/workers-profiling", "~> 0.1", export: "skill"
+  pray "prayfile/wrangler", "~> 0.1", export: "skill"
+end
 ```
-/plugin marketplace add cloudflare/skills
-/plugin install cloudflare@cloudflare
+
+## Use from a path checkout
+
+```prayfile
+prayfile "1"
+
+compose "AGENTS.md" do
+  pray ".agents/project.md"
+  pray "prayfile/getting-started", path: "../cloudflare-prayers/prayers/getting-started", export: "guidance"
+  pray "prayfile/overview", path: "../cloudflare-prayers/prayers/overview", export: "guidance"
+  pray "prayfile/cloudflare-workers-rules", path: "../cloudflare-prayers/prayers/cloudflare-workers-rules", export: "guidance"
+  pray "prayfile/agents-sdk", path: "../cloudflare-prayers/prayers/agents-sdk", export: "guidance"
+  pray "prayfile/artifacts", path: "../cloudflare-prayers/prayers/artifacts", export: "guidance"
+end
+
+tree ".agents/skills" do
+  pray "prayfile/cloudflare-workers-rules", path: "../cloudflare-prayers/prayers/cloudflare-workers-rules", export: "skill"
+  pray "prayfile/agents-sdk", path: "../cloudflare-prayers/prayers/agents-sdk", export: "skill"
+  pray "prayfile/artifacts", path: "../cloudflare-prayers/prayers/artifacts", export: "skill"
+  pray "prayfile/basin", path: "../cloudflare-prayers/prayers/basin", export: "skill"
+  pray "prayfile/cf-cli", path: "../cloudflare-prayers/prayers/cf-cli", export: "skill"
+  pray "prayfile/cloudflare", path: "../cloudflare-prayers/prayers/cloudflare", export: "skill"
+  pray "prayfile/cloudflare-app-bootstrap", path: "../cloudflare-prayers/prayers/cloudflare-app-bootstrap", export: "skill"
+  pray "prayfile/cloudflare-email-service", path: "../cloudflare-prayers/prayers/cloudflare-email-service", export: "skill"
+  pray "prayfile/cloudflare-one", path: "../cloudflare-prayers/prayers/cloudflare-one", export: "skill"
+  pray "prayfile/cloudflare-one-migrations", path: "../cloudflare-prayers/prayers/cloudflare-one-migrations", export: "skill"
+  pray "prayfile/durable-objects", path: "../cloudflare-prayers/prayers/durable-objects", export: "skill"
+  pray "prayfile/flagship", path: "../cloudflare-prayers/prayers/flagship", export: "skill"
+  pray "prayfile/frameworks-on-cloudflare", path: "../cloudflare-prayers/prayers/frameworks-on-cloudflare", export: "skill"
+  pray "prayfile/gateway-workers", path: "../cloudflare-prayers/prayers/gateway-workers", export: "skill"
+  pray "prayfile/k2", path: "../cloudflare-prayers/prayers/k2", export: "skill"
+  pray "prayfile/nextjs-on-cloudflare", path: "../cloudflare-prayers/prayers/nextjs-on-cloudflare", export: "skill"
+  pray "prayfile/programmable-flow-protection", path: "../cloudflare-prayers/prayers/programmable-flow-protection", export: "skill"
+  pray "prayfile/sandbox-migrate-to-next", path: "../cloudflare-prayers/prayers/sandbox-migrate-to-next", export: "skill"
+  pray "prayfile/sandbox-next", path: "../cloudflare-prayers/prayers/sandbox-next", export: "skill"
+  pray "prayfile/sandbox-stable", path: "../cloudflare-prayers/prayers/sandbox-stable", export: "skill"
+  pray "prayfile/turnstile-spin", path: "../cloudflare-prayers/prayers/turnstile-spin", export: "skill"
+  pray "prayfile/web-perf", path: "../cloudflare-prayers/prayers/web-perf", export: "skill"
+  pray "prayfile/workers-best-practices", path: "../cloudflare-prayers/prayers/workers-best-practices", export: "skill"
+  pray "prayfile/workers-development", path: "../cloudflare-prayers/prayers/workers-development", export: "skill"
+  pray "prayfile/workers-profiling", path: "../cloudflare-prayers/prayers/workers-profiling", export: "skill"
+  pray "prayfile/wrangler", path: "../cloudflare-prayers/prayers/wrangler", export: "skill"
+end
 ```
 
-### VS Code / GitHub Copilot
+Then:
 
-Install directly from this repository:
-
-1. Enable `chat.plugins.enabled` in VS Code settings.
-2. Open the Command Palette and run **Chat: Install Plugin From Source**.
-3. Enter `https://github.com/cloudflare/skills`.
-
-For marketplace installation or troubleshooting, see [VS Code's agent plugin documentation](https://code.visualstudio.com/docs/agent-customization/agent-plugins).
-
-### Cursor
-
-Install from the Cursor Marketplace or add manually via **Settings > Rules > Add Rule > Remote Rule (Github)** with `cloudflare/skills`.
-
-### npx skills
-
-Install using the [`npx skills`](https://skills.sh) CLI:
-
-```
-npx skills add https://github.com/cloudflare/skills
+```sh
+pray install
+pray verify
 ```
 
-### GitHub CLI
+## Package catalog
 
-Install using [`gh skill`](https://cli.github.com/manual/gh_skill) from the GitHub CLI:
+- `prayfile/agents-sdk` - Cloudflare agents-sdk skill packaged for pray
+- `prayfile/artifacts` - Cloudflare artifacts skill packaged for pray
+- `prayfile/basin` - Cloudflare basin skill packaged for pray
+- `prayfile/cf-cli` - Cloudflare cf-cli skill packaged for pray
+- `prayfile/cloudflare-app-bootstrap` - Cloudflare cloudflare-app-bootstrap skill packaged for pray
+- `prayfile/cloudflare-email-service` - Cloudflare cloudflare-email-service skill packaged for pray
+- `prayfile/cloudflare-one-migrations` - Cloudflare cloudflare-one-migrations skill packaged for pray
+- `prayfile/cloudflare-one` - Cloudflare cloudflare-one skill packaged for pray
+- `prayfile/cloudflare-workers-rules` - Cloudflare cloudflare-workers-rules skill packaged for pray
+- `prayfile/cloudflare` - Cloudflare cloudflare skill packaged for pray
+- `prayfile/durable-objects` - Cloudflare durable-objects skill packaged for pray
+- `prayfile/flagship` - Cloudflare flagship skill packaged for pray
+- `prayfile/frameworks-on-cloudflare` - Cloudflare frameworks-on-cloudflare skill packaged for pray
+- `prayfile/gateway-workers` - Cloudflare gateway-workers skill packaged for pray
+- `prayfile/k2` - Cloudflare k2 skill packaged for pray
+- `prayfile/nextjs-on-cloudflare` - Cloudflare nextjs-on-cloudflare skill packaged for pray
+- `prayfile/programmable-flow-protection` - Cloudflare programmable-flow-protection skill packaged for pray
+- `prayfile/sandbox-migrate-to-next` - Cloudflare sandbox-migrate-to-next skill packaged for pray
+- `prayfile/sandbox-next` - Cloudflare sandbox-next skill packaged for pray
+- `prayfile/sandbox-stable` - Cloudflare sandbox-stable skill packaged for pray
+- `prayfile/turnstile-spin` - Cloudflare turnstile-spin skill packaged for pray
+- `prayfile/web-perf` - Cloudflare web-perf skill packaged for pray
+- `prayfile/workers-best-practices` - Cloudflare workers-best-practices skill packaged for pray
+- `prayfile/workers-development` - Cloudflare workers-development skill packaged for pray
+- `prayfile/workers-profiling` - Cloudflare workers-profiling skill packaged for pray
+- `prayfile/wrangler` - Cloudflare wrangler skill packaged for pray
 
+## Develop this repository
+
+```sh
+pray install
+pray verify
+pray package
 ```
-gh skill install cloudflare/skills
-```
 
-### Clone / Copy
-
-Clone this repo and copy the skill folders into the appropriate directory for your agent:
-
-| Agent | Skill Directory | Docs |
-|-------|-----------------|------|
-| Claude Code | `~/.claude/skills/` | [docs](https://code.claude.com/docs/en/skills) |
-| Cursor | `~/.cursor/skills/` | [docs](https://cursor.com/docs/context/skills) |
-| OpenCode | `~/.config/opencode/skills/` | [docs](https://opencode.ai/docs/skills/) |
-| OpenAI Codex | `~/.codex/skills/` | [docs](https://developers.openai.com/codex/skills/) |
-| Pi | `~/.pi/agent/skills/` | [docs](https://github.com/earendil-works/pi/blob/main/packages/coding-agent/docs/skills.md) |
-
-## Skills
-
-Skills are contextual and auto-loaded based on your conversation. When a request matches a skill's triggers, the agent loads and applies the relevant skill to provide accurate, up-to-date guidance.
-
-| Skill | Useful for |
-|-------|------------|
-| cloudflare | Helps agents discover which Cloudflare products fit their needs, then find the right skills and docs |
-| basin | Building analytics workflows with Basin Pipelines, Basin Catalog, and Basin SQL; includes the Data Platform rebrand |
-| k2 | Building durable K2 Streams with HTTP or Worker producers and subscription consumers |
-| frameworks-on-cloudflare | Astro, SvelteKit, React Router, TanStack Start, Nuxt, Hono, and SPAs on Workers; routes to each framework's Workers guide and agent guidance |
-| flagship | Feature flags with Flagship: the Workers binding, OpenFeature SDKs, targeting rules, percentage rollouts, and local flag stores |
-| artifacts | Git-compatible versioned storage: the Workers binding, repo-scoped tokens, and pushing commits from a Worker |
-| nextjs-on-cloudflare | Next.js on Workers with vinext; routes to vinext's upstream skills and docs |
-| agents-sdk | Building stateful AI agents with state, scheduling, RPC, MCP servers, email, and streaming chat |
-| durable-objects | Stateful coordination (chat rooms, games, booking), RPC, SQLite, alarms, WebSockets |
-| sandbox-next | Sandbox on `@cloudflare/sandbox@next` (1.0 preview); recommended for new projects |
-| sandbox-stable | Sandbox on the current stable `@cloudflare/sandbox` package |
-| sandbox-migrate-to-next | Port a stable Sandbox app to `@cloudflare/sandbox@next` |
-| cf-cli | Cloudflare CLI (`cf`) 1.0 — recommended default CLI for all new and existing Cloudflare projects, including migrating from Wrangler |
-| wrangler | Deploying and managing unmigrated Wrangler projects (`wrangler.jsonc` / `wrangler.toml`) across Workers, KV, R2, D1, Vectorize, Queues, and Workflows |
-| cloudflare-app-bootstrap | Getting a new or checked-out app to a working local request: bindings, secrets, initial data, and verification |
-| workers-best-practices | Writing, reviewing, or configuring production Workers |
-| workers-development | Local development and debugging with Local Explorer: binding data, traces, and logs; routes deployed-Worker debugging to observability |
-| workers-profiling | Profiling CPU usage and allocation hotspots in deployed Workers and Durable Objects |
-| cloudflare-email-service | Implementing or troubleshooting Email Sending, Email Routing, and delivery configuration |
-| turnstile-spin | Setting up, repairing, or migrating Turnstile bot verification, including server-side Siteverify |
-| web-perf | Auditing Core Web Vitals (FCP, LCP, TBT, CLS), render-blocking resources, network chains |
-| cloudflare-one | Designing, configuring, troubleshooting, or reviewing [Cloudflare One](https://developers.cloudflare.com/cloudflare-one/) deployments across Access, Gateway, WARP, Tunnel, Magic WAN, DLP, CASB, posture, and identity, including service-token access for agents and other non-browser clients |
-| cloudflare-one-migrations | Migration assessments, policy mapping, rollout plans, and gap analysis for Zscaler, Palo Alto, legacy VPN/SWG, and SASE migrations to Cloudflare One |
-| gateway-workers | Writing and reviewing Workers invoked by the Forward action in Gateway HTTP policies |
-| programmable-flow-protection | Writing, verifying, testing, and deploying Programmable Flow Protection programs that filter UDP traffic for Magic Transit |
-
-## MCP Servers
-
-This plugin includes Cloudflare's main [remote MCP server](https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/) for enhanced functionality:
-
-| Server | Purpose |
-|--------|---------|
-| cloudflare | Access the Cloudflare API and current developer documentation through the Code Mode MCP server |
-
-Cloudflare also publishes product-specific MCP servers. This plugin intentionally bundles only the main `cloudflare` server.
+Source prayers live under `prayers/<name>/`. Git install reads that path source. This repository does not publish a `prayers/v1/` catalog yet.

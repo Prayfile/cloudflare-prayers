@@ -1,0 +1,30 @@
+Package::Specification.new do |spec|
+  spec.name = "prayfile/cloudflare-one"
+  spec.version = "0.1.0"
+  spec.summary = "Cloudflare cloudflare-one skill packaged for pray"
+  spec.description = "Design, configure, troubleshoot, or review Cloudflare One Zero Trust and SASE deployments. Use cloudflare-one-migrations for migration planning from other vendors. Also use when an agent, script, crawler, or other non-browser client needs to reach a webpage or API protected by Cloudflare Access."
+  spec.authors = ["Cloudflare, Inc.", "Prayfile"]
+  spec.maintainers = ["Prayfile"]
+  spec.license = "Apache-2.0"
+  spec.homepage = "https://github.com/Prayfile/cloudflare-prayers"
+  spec.source_code_uri = "https://github.com/cloudflare/skills/tree/main/skills/cloudflare-one"
+  spec.prayfile_version = ">= 1.27"
+  spec.files = [
+    "README.md",
+    "exports/guidance.md",
+    "skills/cloudflare-one/SKILL.md",
+    "skills/cloudflare-one/references/skill-feedback.md"
+  ]
+  spec.exports = {
+    "guidance" => {
+      type: "fragment",
+      path: "exports/guidance.md",
+      summary: "Standing trigger and constraints for cloudflare-one"
+    },
+    "skill" => {
+      type: "folder",
+      path: "skills/cloudflare-one",
+      summary: "Design, configure, troubleshoot, or review Cloudflare One Zero Trust and SASE deployments. Use cloudflare-one-migrations for migration planning from other vendors. Also use when an agent, script, crawler, or other non-browser client needs to reach a webpage or API protected by Cloudflare Access."
+    }
+  }
+end

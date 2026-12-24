@@ -1,0 +1,7 @@
+# prayfile/k2
+
+Cloudflare k2 skill: Build and troubleshoot Cloudflare K2 or K2 Streams durable logs. Use for stream setup, producing from Workers or HTTP, c
+
+Exports:
+- `guidance`
+- `skill`

@@ -1,0 +1,35 @@
+Package::Specification.new do |spec|
+  spec.name = "prayfile/cloudflare-email-service"
+  spec.version = "0.1.0"
+  spec.summary = "Cloudflare cloudflare-email-service skill packaged for pray"
+  spec.description = "Implement or troubleshoot Cloudflare Email Sending and Email Routing integrations and their delivery configuration."
+  spec.authors = ["Cloudflare, Inc.", "Prayfile"]
+  spec.maintainers = ["Prayfile"]
+  spec.license = "Apache-2.0"
+  spec.homepage = "https://github.com/Prayfile/cloudflare-prayers"
+  spec.source_code_uri = "https://github.com/cloudflare/skills/tree/main/skills/cloudflare-email-service"
+  spec.prayfile_version = ">= 1.27"
+  spec.files = [
+    "README.md",
+    "exports/guidance.md",
+    "skills/cloudflare-email-service/SKILL.md",
+    "skills/cloudflare-email-service/references/cli-and-mcp.md",
+    "skills/cloudflare-email-service/references/deliverability.md",
+    "skills/cloudflare-email-service/references/rest-api.md",
+    "skills/cloudflare-email-service/references/routing.md",
+    "skills/cloudflare-email-service/references/sending.md",
+    "skills/cloudflare-email-service/references/skill-feedback.md"
+  ]
+  spec.exports = {
+    "guidance" => {
+      type: "fragment",
+      path: "exports/guidance.md",
+      summary: "Standing trigger and constraints for cloudflare-email-service"
+    },
+    "skill" => {
+      type: "folder",
+      path: "skills/cloudflare-email-service",
+      summary: "Implement or troubleshoot Cloudflare Email Sending and Email Routing integrations and their delivery configuration."
+    }
+  }
+end

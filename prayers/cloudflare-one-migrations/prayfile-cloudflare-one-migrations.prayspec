@@ -1,0 +1,30 @@
+Package::Specification.new do |spec|
+  spec.name = "prayfile/cloudflare-one-migrations"
+  spec.version = "0.1.0"
+  spec.summary = "Cloudflare cloudflare-one-migrations skill packaged for pray"
+  spec.description = "Assess and plan migrations from existing VPN, SWG, or SASE platforms to Cloudflare One, including policy mapping, parity gaps, and rollout."
+  spec.authors = ["Cloudflare, Inc.", "Prayfile"]
+  spec.maintainers = ["Prayfile"]
+  spec.license = "Apache-2.0"
+  spec.homepage = "https://github.com/Prayfile/cloudflare-prayers"
+  spec.source_code_uri = "https://github.com/cloudflare/skills/tree/main/skills/cloudflare-one-migrations"
+  spec.prayfile_version = ">= 1.27"
+  spec.files = [
+    "README.md",
+    "exports/guidance.md",
+    "skills/cloudflare-one-migrations/SKILL.md",
+    "skills/cloudflare-one-migrations/references/skill-feedback.md"
+  ]
+  spec.exports = {
+    "guidance" => {
+      type: "fragment",
+      path: "exports/guidance.md",
+      summary: "Standing trigger and constraints for cloudflare-one-migrations"
+    },
+    "skill" => {
+      type: "folder",
+      path: "skills/cloudflare-one-migrations",
+      summary: "Assess and plan migrations from existing VPN, SWG, or SASE platforms to Cloudflare One, including policy mapping, parity gaps, and rollout."
+    }
+  }
+end
