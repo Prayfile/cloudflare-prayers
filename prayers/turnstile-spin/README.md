@@ -5,3 +5,5 @@ Cloudflare turnstile-spin skill: Set up, repair, or migrate to Cloudflare Turnst
 Exports:
 - `guidance`
 - `skill`
+
+See LICENSE.

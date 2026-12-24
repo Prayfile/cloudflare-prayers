@@ -1,6 +1,6 @@
 Package::Specification.new do |spec|
   spec.name = "cloudflare/turnstile-spin"
-  spec.version = "0.1.0"
+  spec.version = "0.1.1"
   spec.summary = "Cloudflare turnstile-spin skill packaged for pray"
   spec.description = "Set up, repair, or migrate to Cloudflare Turnstile bot verification in an existing frontend and backend, including server-side Siteverify."
   spec.authors = ["Cloudflare, Inc.", "Prayfile"]
@@ -10,6 +10,8 @@ Package::Specification.new do |spec|
   spec.source_code_uri = "https://github.com/cloudflare/skills/tree/main/skills/turnstile-spin"
   spec.prayfile_version = ">= 1.27"
   spec.files = [
+    "NOTICE",
+    "LICENSE",
     "README.md",
     "exports/guidance.md",
     "skills/turnstile-spin/README.md",

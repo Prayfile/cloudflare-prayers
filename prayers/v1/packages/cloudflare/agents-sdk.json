@@ -60,6 +60,66 @@
         "character_count": 50455,
         "token_count": 512
       }
+    },
+    {
+      "version": "0.1.1",
+      "artifact": "v1/artifacts/cloudflare/agents-sdk/0.1.1/cloudflare-agents-sdk-0.1.1.praypkg",
+      "artifact_hash": "sha256:6bb1e82bb7fea0653ba3f0f8260a410dfc52407dd88f238e6416a4a5ee12d78f",
+      "tree_hash": "sha256:2d23da4328127be9fb1392c0f92b7e01a31a15242f7793dd82cf08783ed0546d",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798129276,
+      "signature": "sha256:4bb8772bdcef359123a771bc682f684b333cb4e32e83c2aca83f35f48a5cdd35",
+      "derived_metadata": {
+        "summary": "Cloudflare agents-sdk skill packaged for pray — Build, debug, or review Cloudflare Agents SDK applications using the agents package.",
+        "topics": [
+          "work",
+          "that",
+          "license",
+          "works",
+          "derivative"
+        ],
+        "categories": [
+          "automation"
+        ],
+        "possible_effects": [
+          "reduces manual steps"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              45,
+              53,
+              38,
+              47,
+              12,
+              18,
+              37,
+              41,
+              14,
+              19,
+              24,
+              10,
+              67,
+              25,
+              46,
+              16
+            ]
+          }
+        ],
+        "file_count": 25,
+        "character_count": 62521,
+        "token_count": 512
+      }
     }
   ]
 }

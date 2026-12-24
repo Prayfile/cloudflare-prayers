@@ -5,3 +5,5 @@ Cloudflare sandbox-stable skill: Build or maintain Cloudflare Sandbox apps on th
 Exports:
 - `guidance`
 - `skill`
+
+See LICENSE.

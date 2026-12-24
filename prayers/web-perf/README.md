@@ -5,3 +5,5 @@ Cloudflare web-perf skill: Audit, diagnose, or optimize website loading and inte
 Exports:
 - `guidance`
 - `skill`
+
+See LICENSE.

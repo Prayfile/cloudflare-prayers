@@ -1,6 +1,6 @@
 Package::Specification.new do |spec|
   spec.name = "cloudflare/wrangler"
-  spec.version = "0.1.0"
+  spec.version = "0.1.1"
   spec.summary = "Cloudflare wrangler skill packaged for pray"
   spec.description = "Run or troubleshoot Wrangler CLI commands in existing projects that still have a wrangler.jsonc, wrangler.json, or wrangler.toml file, including local development, Previews, deployment, and resource management. Cloudflare CLI (cf) 1.0 is the recommended default for all new applications, and existing Wrangler projects are advised to attempt migrating to cf with cf migrate."
   spec.authors = ["Cloudflare, Inc.", "Prayfile"]
@@ -10,6 +10,8 @@ Package::Specification.new do |spec|
   spec.source_code_uri = "https://github.com/cloudflare/skills/tree/main/skills/wrangler"
   spec.prayfile_version = ">= 1.27"
   spec.files = [
+    "NOTICE",
+    "LICENSE",
     "README.md",
     "exports/guidance.md",
     "skills/wrangler/SKILL.md",

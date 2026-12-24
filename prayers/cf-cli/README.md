@@ -5,3 +5,5 @@ Cloudflare cf-cli skill: Cloudflare's official cf CLI (1.0, generally available)
 Exports:
 - `guidance`
 - `skill`
+
+See LICENSE.

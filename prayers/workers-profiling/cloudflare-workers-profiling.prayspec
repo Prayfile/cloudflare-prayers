@@ -1,6 +1,6 @@
 Package::Specification.new do |spec|
   spec.name = "cloudflare/workers-profiling"
-  spec.version = "0.1.0"
+  spec.version = "0.1.1"
   spec.summary = "Cloudflare workers-profiling skill packaged for pray"
   spec.description = "Profile or debug CPU usage and memory allocation in deployed Cloudflare Workers and Durable Objects. Then use this information to optimize your code."
   spec.authors = ["Cloudflare, Inc.", "Prayfile"]
@@ -10,6 +10,8 @@ Package::Specification.new do |spec|
   spec.source_code_uri = "https://github.com/cloudflare/skills/tree/main/skills/workers-profiling"
   spec.prayfile_version = ">= 1.27"
   spec.files = [
+    "NOTICE",
+    "LICENSE",
     "README.md",
     "exports/guidance.md",
     "skills/workers-profiling/SKILL.md",

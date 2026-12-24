@@ -5,3 +5,5 @@ Cloudflare workers-development skill: Run, inspect, and debug Cloudflare Workers
 Exports:
 - `guidance`
 - `skill`
+
+See LICENSE.

@@ -5,3 +5,5 @@ Cloudflare durable-objects skill: Build, debug, or review Cloudflare Durable Obj
 Exports:
 - `guidance`
 - `skill`
+
+See LICENSE.

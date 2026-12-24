@@ -5,3 +5,5 @@ Cloudflare gateway-workers skill: Build, debug, or review Cloudflare Workers inv
 Exports:
 - `guidance`
 - `skill`
+
+See LICENSE.

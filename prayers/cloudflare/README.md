@@ -5,3 +5,5 @@ Cloudflare cloudflare skill: Discover and choose Cloudflare products for apps, A
 Exports:
 - `guidance`
 - `skill`
+
+See LICENSE.

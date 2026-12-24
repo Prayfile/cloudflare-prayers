@@ -5,3 +5,5 @@ Cloudflare nextjs-on-cloudflare skill: Build, migrate, and deploy Next.js apps o
 Exports:
 - `guidance`
 - `skill`
+
+See LICENSE.

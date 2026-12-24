@@ -1,6 +1,6 @@
 Package::Specification.new do |spec|
   spec.name = "cloudflare/programmable-flow-protection"
-  spec.version = "0.1.0"
+  spec.version = "0.1.1"
   spec.summary = "Cloudflare programmable-flow-protection skill packaged for pray"
   spec.description = "Write, verify, test, debug, review, or deploy Cloudflare Programmable Flow Protection (PFP) programs, C compiled to eBPF that passes or drops UDP packets for Magic Transit. Use for `cf_ebpf_main`, pfp-tools, pfp-verifier errors, PCAP debugging, PFP rules, state, challenges, and parameter maps, and for custom UDP protocols, such as gaming or VoIP, that must survive spoofed floods."
   spec.authors = ["Cloudflare, Inc.", "Prayfile"]
@@ -10,6 +10,8 @@ Package::Specification.new do |spec|
   spec.source_code_uri = "https://github.com/cloudflare/skills/tree/main/skills/programmable-flow-protection"
   spec.prayfile_version = ">= 1.27"
   spec.files = [
+    "NOTICE",
+    "LICENSE",
     "README.md",
     "exports/guidance.md",
     "skills/programmable-flow-protection/SKILL.md",

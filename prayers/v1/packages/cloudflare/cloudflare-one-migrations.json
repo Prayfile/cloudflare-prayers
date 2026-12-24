@@ -60,6 +60,66 @@
         "character_count": 16156,
         "token_count": 512
       }
+    },
+    {
+      "version": "0.1.1",
+      "artifact": "v1/artifacts/cloudflare/cloudflare-one-migrations/0.1.1/cloudflare-cloudflare-one-migrations-0.1.1.praypkg",
+      "artifact_hash": "sha256:7f259648b1536134279bd8a2844206dabaa7534563d84775460f6173fa45fb89",
+      "tree_hash": "sha256:d7636c840418a403d3afa5264ed9b8aa191ead97289c5d00d018753892f6fed3",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798129276,
+      "signature": "sha256:6f4c92b58bc2dc3d358ea28a9a95c24aeedb1469f335c47dfb4c8e7b62b5f074",
+      "derived_metadata": {
+        "summary": "Cloudflare cloudflare-one-migrations skill packaged for pray — Assess and plan migrations from existing VPN, SWG, or SASE platforms to Cloudflare One, including policy mapping, parity",
+        "topics": [
+          "work",
+          "that",
+          "license",
+          "works",
+          "derivative"
+        ],
+        "categories": [
+          "general"
+        ],
+        "possible_effects": [
+          "improves package discovery"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              45,
+              53,
+              38,
+              47,
+              12,
+              18,
+              37,
+              41,
+              14,
+              19,
+              24,
+              10,
+              67,
+              25,
+              46,
+              16
+            ]
+          }
+        ],
+        "file_count": 6,
+        "character_count": 28222,
+        "token_count": 512
+      }
     }
   ]
 }

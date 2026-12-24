@@ -5,3 +5,5 @@ Cloudflare cloudflare-email-service skill: Implement or troubleshoot Cloudflare 
 Exports:
 - `guidance`
 - `skill`
+
+See LICENSE.

@@ -1,6 +1,6 @@
 Package::Specification.new do |spec|
   spec.name = "cloudflare/cf-cli"
-  spec.version = "0.1.0"
+  spec.version = "0.1.1"
   spec.summary = "Cloudflare cf-cli skill packaged for pray"
   spec.description = "Cloudflare's official cf CLI (1.0, generally available) — the recommended default CLI for all new and existing Cloudflare projects. Use for finding and running Cloudflare commands from the terminal — sign-in and profiles, cf cli search, cf schema, cf docs search, cf init/dev/build/deploy, migrating Wrangler projects with cf migrate, resource commands for DNS, zones, D1, KV, and R2 — and for choosing between cf and Wrangler in a project."
   spec.authors = ["Cloudflare, Inc.", "Prayfile"]
@@ -10,6 +10,8 @@ Package::Specification.new do |spec|
   spec.source_code_uri = "https://github.com/cloudflare/skills/tree/main/skills/cf-cli"
   spec.prayfile_version = ">= 1.27"
   spec.files = [
+    "NOTICE",
+    "LICENSE",
     "README.md",
     "exports/guidance.md",
     "skills/cf-cli/SKILL.md",

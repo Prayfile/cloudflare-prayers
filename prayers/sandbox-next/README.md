@@ -5,3 +5,5 @@ Cloudflare sandbox-next skill: Build or maintain Cloudflare Sandbox apps on @clo
 Exports:
 - `guidance`
 - `skill`
+
+See LICENSE.

@@ -5,3 +5,5 @@ Cloudflare k2 skill: Build and troubleshoot Cloudflare K2 or K2 Streams durable 
 Exports:
 - `guidance`
 - `skill`
+
+See LICENSE.

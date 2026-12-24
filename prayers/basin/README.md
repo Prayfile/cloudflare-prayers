@@ -5,3 +5,5 @@ Cloudflare basin skill: Build and troubleshoot Cloudflare Basin analytics workfl
 Exports:
 - `guidance`
 - `skill`
+
+See LICENSE.

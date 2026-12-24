@@ -60,6 +60,66 @@
         "character_count": 16098,
         "token_count": 512
       }
+    },
+    {
+      "version": "0.1.1",
+      "artifact": "v1/artifacts/cloudflare/wrangler/0.1.1/cloudflare-wrangler-0.1.1.praypkg",
+      "artifact_hash": "sha256:70da0ab86b58032b15e4d31e93e5956710ee3cfab7a0f6218d3d3379ee1558f2",
+      "tree_hash": "sha256:9384d849b35355ab6fd4efee5977ba858350192da1314d034c91284345823e81",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798129276,
+      "signature": "sha256:ce94816f7d9f8023f9b633678f64459b260742885ffc057f05f2ad22ad4370fe",
+      "derived_metadata": {
+        "summary": "Cloudflare wrangler skill packaged for pray — Run or troubleshoot Wrangler CLI commands in existing projects that still have a wrangler.jsonc, wrangler.json, or wrang",
+        "topics": [
+          "work",
+          "that",
+          "license",
+          "works",
+          "derivative"
+        ],
+        "categories": [
+          "general"
+        ],
+        "possible_effects": [
+          "improves package discovery"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              45,
+              53,
+              38,
+              47,
+              12,
+              18,
+              37,
+              41,
+              14,
+              19,
+              24,
+              10,
+              67,
+              25,
+              46,
+              16
+            ]
+          }
+        ],
+        "file_count": 6,
+        "character_count": 28164,
+        "token_count": 512
+      }
     }
   ]
 }

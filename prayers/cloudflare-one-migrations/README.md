@@ -5,3 +5,5 @@ Cloudflare cloudflare-one-migrations skill: Assess and plan migrations from exis
 Exports:
 - `guidance`
 - `skill`
+
+See LICENSE.

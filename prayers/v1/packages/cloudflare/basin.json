@@ -60,6 +60,66 @@
         "character_count": 57128,
         "token_count": 512
       }
+    },
+    {
+      "version": "0.1.1",
+      "artifact": "v1/artifacts/cloudflare/basin/0.1.1/cloudflare-basin-0.1.1.praypkg",
+      "artifact_hash": "sha256:48350f8528ff313a6bad09d22f914fc650723ab5523a6b6e86f54ffe85fb3c19",
+      "tree_hash": "sha256:504d849d0e2a8d34e2249d604831b61476f9ac2577b6636dc9ce439bdc39a72e",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798129276,
+      "signature": "sha256:43069789b4b5dc2dd9fc6ee14e0512eb1fb99a09249e005f254adf0c65f2d032",
+      "derived_metadata": {
+        "summary": "Cloudflare basin skill packaged for pray — Build and troubleshoot Cloudflare Basin analytics workflows with Basin Pipelines, Basin Catalog, and Basin SQL. Use for",
+        "topics": [
+          "work",
+          "that",
+          "license",
+          "works",
+          "derivative"
+        ],
+        "categories": [
+          "automation"
+        ],
+        "possible_effects": [
+          "reduces manual steps"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              45,
+              53,
+              38,
+              47,
+              12,
+              18,
+              37,
+              41,
+              14,
+              19,
+              24,
+              10,
+              67,
+              25,
+              46,
+              16
+            ]
+          }
+        ],
+        "file_count": 21,
+        "character_count": 69194,
+        "token_count": 512
+      }
     }
   ]
 }

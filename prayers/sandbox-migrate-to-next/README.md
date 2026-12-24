@@ -5,3 +5,5 @@ Cloudflare sandbox-migrate-to-next skill: Migrate Cloudflare Sandbox apps from s
 Exports:
 - `guidance`
 - `skill`
+
+See LICENSE.

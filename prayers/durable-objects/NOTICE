@@ -1,0 +1,9 @@
+cloudflare-prayers
+Copyright Cloudflare, Inc.
+
+This product includes skill text from https://github.com/cloudflare/skills,
+licensed under the Apache License, Version 2.0.
+
+Changes: files were rearranged into pray packages and standing-rule
+fragments. This distribution is unofficial and is not endorsed by
+Cloudflare, Inc.

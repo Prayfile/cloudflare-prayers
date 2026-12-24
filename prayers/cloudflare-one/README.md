@@ -5,3 +5,5 @@ Cloudflare cloudflare-one skill: Design, configure, troubleshoot, or review Clou
 Exports:
 - `guidance`
 - `skill`
+
+See LICENSE.

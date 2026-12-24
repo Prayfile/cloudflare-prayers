@@ -5,3 +5,5 @@ Cloudflare cloudflare-app-bootstrap skill: Get a Cloudflare Workers app to a wor
 Exports:
 - `guidance`
 - `skill`
+
+See LICENSE.

@@ -5,3 +5,5 @@ Cloudflare wrangler skill: Run or troubleshoot Wrangler CLI commands in existing
 Exports:
 - `guidance`
 - `skill`
+
+See LICENSE.

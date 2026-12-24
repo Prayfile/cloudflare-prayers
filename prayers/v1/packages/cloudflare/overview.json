@@ -56,6 +56,62 @@
         "character_count": 2398,
         "token_count": 241
       }
+    },
+    {
+      "version": "0.1.1",
+      "artifact": "v1/artifacts/cloudflare/overview/0.1.1/cloudflare-overview-0.1.1.praypkg",
+      "artifact_hash": "sha256:2550389c0d81ded82e78e79edcbe1f0c0e7b022acb158a1091931a78ab0b28e3",
+      "tree_hash": "sha256:b497fc4a4a6606786832ed636e14ea26681dc19bf4501e74472b94b348a2e421",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798129276,
+      "signature": "sha256:184258e45b7e42b1c051c95598efbaa5d61aede921321ec4868a82c01e41fda4",
+      "derived_metadata": {
+        "summary": "Catalog of packages in this repository — Lists packages published by this repository.",
+        "topics": [
+          "cloudflare",
+          "skill",
+          "packaged",
+          "pray",
+          "workers"
+        ],
+        "categories": [
+          "general"
+        ],
+        "possible_effects": [
+          "improves package discovery"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              5,
+              4,
+              14,
+              108,
+              13,
+              22,
+              20,
+              11,
+              6,
+              8,
+              6,
+              10,
+              64,
+              24,
+              8,
+              8
+            ]
+          }
+        ],
+        "file_count": 3,
+        "character_count": 3477,
+        "token_count": 331
+      }
     }
   ]
 }

@@ -5,3 +5,5 @@ Cloudflare frameworks-on-cloudflare skill: Build, migrate, and deploy web-framew
 Exports:
 - `guidance`
 - `skill`
+
+See LICENSE.

@@ -5,3 +5,5 @@ Cloudflare artifacts skill: Build, debug, or review code that uses Cloudflare Ar
 Exports:
 - `guidance`
 - `skill`
+
+See LICENSE.

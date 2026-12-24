@@ -57,6 +57,66 @@
         "character_count": 6493,
         "token_count": 512
       }
+    },
+    {
+      "version": "0.1.1",
+      "artifact": "v1/artifacts/cloudflare/workers-development/0.1.1/cloudflare-workers-development-0.1.1.praypkg",
+      "artifact_hash": "sha256:6f1a43181f9344f4ce63a4de336e718d0aa5d75a78e80687a283919297ce132e",
+      "tree_hash": "sha256:daf4245abe04265cfa1642fe27a0b92ae21b872a4500a7855898cd48285fae40",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798129276,
+      "signature": "sha256:bee3f476a3dd380b0db6798c7afb6f8ba206900bf1b511812923dcafe6bbb6f4",
+      "derived_metadata": {
+        "summary": "Cloudflare workers-development skill packaged for pray — Run, inspect, and debug Cloudflare Workers during local development with cf dev, wrangler dev, or the Cloudflare Vite pl",
+        "topics": [
+          "work",
+          "that",
+          "license",
+          "works",
+          "derivative"
+        ],
+        "categories": [
+          "testing"
+        ],
+        "possible_effects": [
+          "improves validation"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              45,
+              53,
+              38,
+              47,
+              12,
+              18,
+              37,
+              41,
+              14,
+              19,
+              24,
+              10,
+              67,
+              25,
+              46,
+              16
+            ]
+          }
+        ],
+        "file_count": 6,
+        "character_count": 18559,
+        "token_count": 512
+      }
     }
   ]
 }

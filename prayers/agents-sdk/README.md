@@ -5,3 +5,5 @@ Cloudflare agents-sdk skill: Build, debug, or review Cloudflare Agents SDK appli
 Exports:
 - `guidance`
 - `skill`
+
+See LICENSE.

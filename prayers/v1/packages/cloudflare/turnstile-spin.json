@@ -60,6 +60,66 @@
         "character_count": 97553,
         "token_count": 512
       }
+    },
+    {
+      "version": "0.1.1",
+      "artifact": "v1/artifacts/cloudflare/turnstile-spin/0.1.1/cloudflare-turnstile-spin-0.1.1.praypkg",
+      "artifact_hash": "sha256:9583666e2fdaadeeac848b195ed100f65062ea913fa4c870d0967fcb3f773368",
+      "tree_hash": "sha256:54c2b063d2e31a9bd0b382c00afaed5d051c94d83fcd50d4f25a182030f845ea",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798129276,
+      "signature": "sha256:80731bae48908a13e76b1bfa047610fe0df77306d52990cdcdbb524069cfc15f",
+      "derived_metadata": {
+        "summary": "Cloudflare turnstile-spin skill packaged for pray — Set up, repair, or migrate to Cloudflare Turnstile bot verification in an existing frontend and backend, including serve",
+        "topics": [
+          "work",
+          "that",
+          "license",
+          "works",
+          "derivative"
+        ],
+        "categories": [
+          "testing"
+        ],
+        "possible_effects": [
+          "improves validation"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              45,
+              53,
+              38,
+              47,
+              12,
+              18,
+              37,
+              41,
+              14,
+              19,
+              24,
+              10,
+              67,
+              25,
+              46,
+              16
+            ]
+          }
+        ],
+        "file_count": 19,
+        "character_count": 109619,
+        "token_count": 512
+      }
     }
   ]
 }

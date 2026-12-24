@@ -5,3 +5,5 @@ Cloudflare workers-profiling skill: Profile or debug CPU usage and memory alloca
 Exports:
 - `guidance`
 - `skill`
+
+See LICENSE.

@@ -57,6 +57,66 @@
         "character_count": 3082,
         "token_count": 292
       }
+    },
+    {
+      "version": "0.1.1",
+      "artifact": "v1/artifacts/cloudflare/cloudflare-workers-rules/0.1.1/cloudflare-cloudflare-workers-rules-0.1.1.praypkg",
+      "artifact_hash": "sha256:2f4e5c5f39925e132e4787b49c3e96e89b6f4f5243de00f4a68e3c47669d5ac1",
+      "tree_hash": "sha256:01d1a1d4d809d536c0b1a111b0cf5f3b46d0f2ad2e57f148b5693ad20cf484c5",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798129276,
+      "signature": "sha256:25e71bd158c259431bb79e90ac112920a23edb1d403f840665a33522768107d1",
+      "derived_metadata": {
+        "summary": "Cloudflare cloudflare-workers-rules skill packaged for pray — Converted from cloudflare/skills rules/workers.mdc.",
+        "topics": [
+          "work",
+          "that",
+          "license",
+          "works",
+          "derivative"
+        ],
+        "categories": [
+          "general"
+        ],
+        "possible_effects": [
+          "improves package discovery"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              45,
+              53,
+              38,
+              47,
+              12,
+              18,
+              37,
+              41,
+              14,
+              19,
+              24,
+              10,
+              67,
+              25,
+              46,
+              16
+            ]
+          }
+        ],
+        "file_count": 6,
+        "character_count": 15148,
+        "token_count": 512
+      }
     }
   ]
 }

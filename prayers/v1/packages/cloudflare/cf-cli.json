@@ -60,6 +60,66 @@
         "character_count": 12410,
         "token_count": 512
       }
+    },
+    {
+      "version": "0.1.1",
+      "artifact": "v1/artifacts/cloudflare/cf-cli/0.1.1/cloudflare-cf-cli-0.1.1.praypkg",
+      "artifact_hash": "sha256:597cdf413767c6668d469ac4cc123081c7ac75e49edf4db5e0c635e2d35be1f7",
+      "tree_hash": "sha256:aaaed5b50e3615ffa0ebc742c6e5fe7ec155e64e8a78dd8d3f5337a0a38e8e22",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798129276,
+      "signature": "sha256:2ce7b92a2d6a97a055be79cdc408765c8cf44b6a4be9adce8dfd814b4e5910c2",
+      "derived_metadata": {
+        "summary": "Cloudflare cf-cli skill packaged for pray — Cloudflare's official cf CLI (1.0, generally available) — the recommended default CLI for all new and existing Cloudflar",
+        "topics": [
+          "work",
+          "that",
+          "license",
+          "works",
+          "derivative"
+        ],
+        "categories": [
+          "general"
+        ],
+        "possible_effects": [
+          "improves package discovery"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              45,
+              53,
+              38,
+              47,
+              12,
+              18,
+              37,
+              41,
+              14,
+              19,
+              24,
+              10,
+              67,
+              25,
+              46,
+              16
+            ]
+          }
+        ],
+        "file_count": 6,
+        "character_count": 24476,
+        "token_count": 512
+      }
     }
   ]
 }

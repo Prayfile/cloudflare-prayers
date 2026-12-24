@@ -5,3 +5,5 @@ Cloudflare workers-best-practices skill: Cloudflare Workers best practices for p
 Exports:
 - `guidance`
 - `skill`
+
+See LICENSE.

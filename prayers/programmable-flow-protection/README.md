@@ -5,3 +5,5 @@ Cloudflare programmable-flow-protection skill: Write, verify, test, debug, revie
 Exports:
 - `guidance`
 - `skill`
+
+See LICENSE.

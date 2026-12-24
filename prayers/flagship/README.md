@@ -5,3 +5,5 @@ Cloudflare flagship skill: Build, debug, or review code that uses Cloudflare Fla
 Exports:
 - `guidance`
 - `skill`
+
+See LICENSE.
